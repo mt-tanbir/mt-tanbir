@@ -14,9 +14,3 @@ WordPress & Front-end Developer based in Uttara, Dhaka, Bangladesh, with 2 years
 
 ## Tech Stack
 WordPress · Elementor · WooCommerce · HTML5 · CSS3 · JavaScript · jQuery · Tailwind CSS · Bootstrap · Git · GitHub · Figma · Photoshop
-
-## Selected Work
-- Mia Without Borders — solo travel blog and shop
-- Bau Sauber — German construction-supply trade shop
-- ThanQ Originals — fashion e-commerce
-- AtoZ BD — gadget accessories store
